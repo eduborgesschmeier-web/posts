@@ -1,0 +1,11 @@
+sku,produto,categoria,custo_fornecedor,preco_venda,fornecedor,prazo_dias,status
+CAM-001,Camiseta básica algodão preta,camisa,,,A_definir,,pendente
+CAM-002,Camiseta básica algodão branca,camisa,,,A_definir,,pendente
+CAM-003,Camiseta oversized preta,camisa,,,A_definir,,pendente
+CAM-004,Camiseta oversized off-white,camisa,,,A_definir,,pendente
+CAM-005,Camiseta estampada frase,camisa,,,A_definir,,pendente
+CAM-006,Camiseta dry fit esportiva,camisa,,,A_definir,,pendente
+BON-001,Boné aba curva preto,bone,,,A_definir,,pendente
+BON-002,Boné aba reta preto,bone,,,A_definir,,pendente
+BON-003,Boné trucker,bone,,,A_definir,,pendente
+BON-004,Boné dad hat bege,bone,,,A_definir,,pendente

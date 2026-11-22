@@ -1,0 +1,8 @@
+{
+  "numero": "1001",
+  "cliente": {"nome": "Cliente Teste", "endereco": "Rua Exemplo 100, Caxias do Sul/RS", "cep": "95000-000", "telefone": "54999999999"},
+  "itens": [
+    {"sku": "CAM-003", "qtd": 1, "variacao": "M / preta"},
+    {"sku": "BON-001", "qtd": 2, "variacao": "preto"}
+  ]
+}
