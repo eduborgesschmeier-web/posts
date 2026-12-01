@@ -10,3 +10,4 @@
 Formato das imagens: 1080x1350 (retrato), exportadas em 2x. No LinkedIn, o carrossel vai como documento (PDF).
 Espaçar alguns dias entre posts. Estados: `rascunho`, `publicado`, `falhou`.
 | 5 | posts/2026-11-20-genesis-unknown.md | video/genesis-unknown/genesis-unknown-v2.mp4 (46 s, 1080x1350, sem áudio; v2: "Em pesquisa. Em breve.") | rascunho (postar manualmente: o Composio não recebe o arquivo) | |
+| 6+ | calendario/2026-12-calendario-13-posts.md | calendário de 13 posts (01 a 13/12) | post 1 publicado em 01/12; os demais conforme a tabela | |
