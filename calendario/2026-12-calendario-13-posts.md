@@ -4,9 +4,17 @@ Regras: todo número vem do repo ou dos relatórios dos agentes (fonte ao lado).
 exceto o post 1, que ele autorizou. O Composio publica só texto (não recebe arquivo): posts com mídia o Edu sobe à mão.
 Estados: `publicado`, `pronto`, `depende` (falta algo antes de postar).
 
+## Regras da rotina diária (08:23, horário de Brasília)
+A rotina "Post diário no LinkedIn do Eduardo (calendário)" publica no máximo UM post por dia:
+- candidato = linha da tabela com formato exatamente `texto`, estado `pronto` e data menor ou igual a hoje; vale a de data mais antiga;
+- posts com mídia, com estado `depende`, `apagado` ou `publicado` nunca entram;
+- depois de publicar, a rotina troca o estado para `publicado` com a data e o id, e faz commit e push;
+- se não houver candidato, ela não publica nada e avisa. Ela não inventa post.
+- Texto para o LinkedIn: o código do bloco, com os símbolos reservados trocados (regras no prompt da rotina).
+
 | # | Data | Tema | Formato | Estado |
 |---|---|---|---|---|
-| 1 | 01/12 | Genesis Unknown: apresentação | texto | **publicado** (urn:li:share:7533607605555097600) |
+| 1 | 01/12 | Genesis Unknown: apresentação | texto | apagado a pedido do Edu em 01/12; não republicar sem ordem dele |
 | 2 | 02/12 | Pré-registro: por que escrever a regra antes | texto | pronto |
 | 3 | 03/12 | A "irmã sancionada" e o que é O/E | texto + imagem | pronto (imagem: `video/genesis-unknown/quadro-resultado.png`, subir à mão) |
 | 4 | 04/12 | O ganho que não se repetiu | texto | pronto |
@@ -16,7 +24,7 @@ Estados: `publicado`, `pronto`, `depende` (falta algo antes de postar).
 | 8 | 08/12 | Licitações: 3 lições do dado | carrossel (à mão) | depende: OK do Thiago |
 | 9 | 09/12 | Power BI: taxa aparente x intervalo (dados fictícios) | carrossel (à mão) | pronto (`projetos/2026-11-06-atrasos-voos-ficticios/linkedin/carrossel.pdf`) |
 | 10 | 10/12 | Power BI: 25 medidas DAX conferidas | texto | depende: montar e testar no Power BI Desktop antes |
-| 11 | 11/12 | WhatsApp MCP com freios | texto | pronto (diz que não foi testado com WhatsApp real) |
+| 11 | 11/12 | WhatsApp MCP com freios | texto | **publicado** em 01/12 (urn:li:share:7533608405765324800) |
 | 12 | 12/12 | Token Optimizer: 96,5% de contexto repetido | texto | depende: confirmar números e OK do Thiago (dados da factory dele) |
 | 13 | 13/12 | Balanço de 13 dias + pergunta à comunidade | texto | pronto |
 
