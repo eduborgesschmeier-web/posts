@@ -17,7 +17,7 @@ A rotina "Post diário no LinkedIn do Eduardo (calendário)" publica no máximo 
 | 1 | 01/12 | Genesis Unknown: apresentação | texto | apagado a pedido do Edu em 01/12; não republicar sem ordem dele |
 | 2 | 02/12 | Pré-registro: por que escrever a regra antes | texto | publicado 03/12 (urn:li:share:7534284050446925826) |
 | 3 | 03/12 | A "irmã sancionada" e o que é O/E | texto + imagem | pronto (imagem: `video/genesis-unknown/quadro-resultado.png`, subir à mão) |
-| 4 | 04/12 | O ganho que não se repetiu | texto | pronto |
+| 4 | 04/12 | O ganho que não se repetiu | texto | publicado 04/12 (urn:li:share:7534594086851223553) |
 | 5 | 05/12 | Vídeo do Genesis Unknown | vídeo (à mão) | pronto (`video/genesis-unknown/genesis-unknown-v2.mp4`) |
 | 6 | 06/12 | Gerador burro, avaliador exato | texto | pronto |
 | 7 | 07/12 | Licitações: o volume (52,5 mi de propostas) | carrossel (à mão) | depende: OK do Thiago (dados do Fichário, pedido dele) |
