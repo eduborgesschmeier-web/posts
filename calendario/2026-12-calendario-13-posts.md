@@ -19,7 +19,7 @@ A rotina "Post diário no LinkedIn do Eduardo (calendário)" publica no máximo 
 | 3 | 03/12 | A "irmã sancionada" e o que é O/E | texto + imagem | pronto (imagem: `video/genesis-unknown/quadro-resultado.png`, subir à mão) |
 | 4 | 04/12 | O ganho que não se repetiu | texto | publicado 04/12 (urn:li:share:7534594086851223553) |
 | 5 | 05/12 | Vídeo do Genesis Unknown | vídeo (à mão) | pronto (`video/genesis-unknown/genesis-unknown-v2.mp4`) |
-| 6 | 06/12 | Gerador burro, avaliador exato | texto | pronto |
+| 6 | 06/12 | Gerador burro, avaliador exato | texto | publicado 07/12 (urn:li:share:7535680959409524736) |
 | 7 | 07/12 | Licitações: o volume (52,5 mi de propostas) | carrossel (à mão) | depende: OK do Thiago (dados do Fichário, pedido dele) |
 | 8 | 08/12 | Licitações: 3 lições do dado | carrossel (à mão) | depende: OK do Thiago |
 | 9 | 09/12 | Power BI: taxa aparente x intervalo (dados fictícios) | carrossel (à mão) | pronto (`projetos/2026-11-06-atrasos-voos-ficticios/linkedin/carrossel.pdf`) |
