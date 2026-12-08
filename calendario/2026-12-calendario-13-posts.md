@@ -26,7 +26,21 @@ A rotina "Post diário no LinkedIn do Eduardo (calendário)" publica no máximo 
 | 10 | 10/12 | Power BI: 25 medidas DAX conferidas | texto | depende: montar e testar no Power BI Desktop antes |
 | 11 | 11/12 | WhatsApp MCP com freios | texto | **publicado** em 01/12 (urn:li:share:7533608405765324800) |
 | 12 | 12/12 | Token Optimizer: 96,5% de contexto repetido | texto | depende: confirmar números e OK do Thiago (dados da factory dele) |
-| 13 | 13/12 | Balanço de 13 dias + pergunta à comunidade | texto | pronto |
+| 13 | 13/12 | Balanço de 13 dias + pergunta à comunidade | texto | depende: o texto diz 13 posts em 13 dias e isso não é verdade; reescrever antes |
+| 14 | 09/12 | SQL: a linha duplicada depois do JOIN | texto | pronto |
+| 15 | 10/12 | A média esconde quase tudo | texto | pronto |
+| 16 | 11/12 | IA como estagiário rápido | texto | pronto |
+| 17 | 12/12 | Mensagem de commit é documentação | texto | pronto |
+| 18 | 13/12 | Segredo no repositório é segredo publicado | texto | pronto |
+| 19 | 14/12 | Quando sair da planilha e ir para código | texto | pronto |
+| 20 | 15/12 | Log útil conta o porquê | texto | pronto |
+| 21 | 16/12 | Backup que nunca foi restaurado | texto | pronto |
+| 22 | 17/12 | Prompt bom é especificação boa | texto | pronto |
+| 23 | 18/12 | Nome de teste descreve a falha | texto | pronto |
+| 24 | 19/12 | DAX: contexto de filtro | texto | pronto |
+| 25 | 20/12 | Idempotência em APIs | texto | pronto |
+| 26 | 21/12 | Projeto reproduzível vale mais que certificado | texto | pronto |
+| 27 | 22/12 | Cache: fácil de começar, difícil de acertar | texto | pronto |
 
 ---
 
@@ -208,4 +222,188 @@ Fonte: o relatório de contexto da sessão (Genesis Token Optimizer, `apps/genes
 Qual base pública você cruzaria primeiro, e que pergunta faria a ela?
 
 #dadosabertos #cienciadedados #estatística
+```
+
+## Posts gerais de tecnologia (decisão do Edu em 08/12: assuntos gerais, não só os projetos dele)
+
+## Post 14 · 09/12 · SQL: a linha duplicada depois do JOIN
+```
+O erro mais traiçoeiro em SQL: a linha duplicada depois de um JOIN.
+
+Quando você junta duas tabelas por uma chave que não é única de um dos lados, cada linha de um lado se repete uma vez por correspondência no outro. A soma dobra, o total infla e o painel parece certo.
+
+Antes de confiar no número, conte as linhas antes e depois do JOIN. Se o resultado tem mais linhas do que a tabela principal, a chave não é única.
+
+Qual foi o JOIN mais traiçoeiro que você já pegou?
+
+#sql #dados #analytics
+```
+
+## Post 15 · 10/12 · A média esconde quase tudo
+```
+A média esconde quase tudo.
+
+Duas turmas com a mesma média de nota podem ser bem diferentes: uma com todos em 7, outra com metade em 10 e metade em 4. A média é 7 nas duas, a realidade não.
+
+Antes de resumir um número, olhe a distribuição: mediana, mínimo, máximo e um histograma. Se a média e a mediana divergem muito, existe uma cauda puxando o resultado, e é ali que mora a história.
+
+Você costuma olhar a mediana ou só a média?
+
+#estatística #dados #analytics
+```
+
+## Post 16 · 11/12 · IA como estagiário rápido
+```
+Trate um modelo de linguagem como um estagiário muito rápido: ele produz bastante, não cansa e às vezes erra com confiança.
+
+Isso muda o fluxo. Você define a tarefa com critério de aceite, ele propõe, e você verifica com algo que não depende dele: um teste, um número conferido na fonte, uma segunda leitura.
+
+O ganho de velocidade vem de gerar. A confiança vem de verificar. Quem pula a segunda parte só automatizou o erro.
+
+Como você verifica o que a IA te entrega?
+
+#ia #produtividade #tecnologia
+```
+
+## Post 17 · 12/12 · Mensagem de commit é documentação
+```
+Mensagem de commit é documentação que viaja com o código.
+
+Uma boa mensagem responde o porquê, não o quê. O diff já mostra o que mudou. Escreva qual problema aquela mudança resolve e o que você considerou e descartou.
+
+Commits pequenos, cada um com um motivo só, deixam o histórico legível, o revert seguro e a revisão rápida.
+
+Qual é a sua regra para mensagens de commit?
+
+#git #engenharia #desenvolvimento
+```
+
+## Post 18 · 13/12 · Segredo no repositório é segredo publicado
+```
+Segredo no repositório é segredo publicado.
+
+Chave de API, senha de banco e token não pertencem ao código, nem em repositório privado, nem apagados no commit seguinte: o histórico guarda tudo.
+
+O caminho: variável de ambiente ou cofre de segredos, um arquivo de exemplo sem valores e uma varredura automática no CI. Se vazou, a ordem é revogar e trocar a chave primeiro e limpar o histórico depois.
+
+Você já varreu os seus repositórios atrás de segredos?
+
+#segurança #devops #desenvolvimento
+```
+
+## Post 19 · 14/12 · Quando sair da planilha e ir para código
+```
+Quando sair da planilha e ir para código?
+
+Minha regra: se você fez o mesmo passo manual duas vezes, a terceira já é um script. Planilha é ótima para explorar. Quando o processo se repete, ele precisa de entrada conhecida, passos escritos e uma saída que se confere.
+
+Um script em Python não é mais esperto que a planilha. Ele é repetível, versionável e testável, e é isso que torna o resultado confiável.
+
+O que você ainda faz à mão toda semana?
+
+#python #excel #automação
+```
+
+## Post 20 · 15/12 · Log útil conta o porquê
+```
+Um log útil conta o que aconteceu e por quê, não só que deu erro.
+
+Erro sem contexto vira caça ao tesouro às três da manhã. Registre o identificador do pedido, a entrada que causou a falha, o que o sistema tentou fazer e o que decidiu.
+
+Guarde um número de correlação que atravesse os serviços e nunca grave senha, token nem dado pessoal. Log vaza tanto quanto qualquer banco.
+
+O que o seu log diria se ele pudesse falar?
+
+#observabilidade #engenharia #devops
+```
+
+## Post 21 · 16/12 · Backup que nunca foi restaurado
+```
+Backup que nunca foi restaurado é esperança, não backup.
+
+A pergunta certa não é se existe cópia. É: quanto tempo leva para voltar, quanto dado se perde no pior caso e quando foi a última vez que alguém restaurou de verdade num ambiente de teste.
+
+Agende o teste de restauração como se agenda o backup. É o único jeito de descobrir que a chave de criptografia estava só na máquina que queimou.
+
+Quando foi o seu último teste de restauração?
+
+#backup #infraestrutura #segurança
+```
+
+## Post 22 · 17/12 · Prompt bom é especificação boa
+```
+Um bom prompt é uma boa especificação.
+
+Dê o contexto, diga o formato da saída e escreva o critério de aceite: como você saberá que está certo. Peça exemplos de falha e de sucesso. Se a resposta pode ser verificada por um teste, melhor ainda.
+
+Quando o resultado vem ruim, a pergunta útil não é se o modelo é fraco. É: o que faltou na especificação?
+
+Que instrução mais melhorou as suas respostas?
+
+#ia #prompts #produtividade
+```
+
+## Post 23 · 18/12 · Nome de teste descreve a falha
+```
+O nome de um teste deve descrever a falha, não a função.
+
+Um teste chamado calcular total não diz nada quando quebra. Um chamado total não soma itens cancelados diz exatamente o que parou de funcionar e onde procurar.
+
+Escreva o teste de forma que a mensagem de erro seja a primeira linha da investigação. É pouco esforço agora e muito tempo economizado depois.
+
+Como você nomeia os seus testes?
+
+#testes #qualidade #desenvolvimento
+```
+
+## Post 24 · 19/12 · DAX: contexto de filtro
+```
+O conceito mais importante de DAX é o contexto de filtro.
+
+Uma medida não tem um valor fixo: ela é recalculada para cada célula do visual, com os filtros que valem naquele ponto. O mesmo total mostra números diferentes por mês, por região e por produto.
+
+Quando uma medida dá um resultado inesperado, a primeira pergunta é: que filtros estão ativos nessa célula? A função CALCULATE existe justamente para mudar esse contexto de forma explícita.
+
+Qual função DAX mais te surpreendeu?
+
+#powerbi #dax #dataanalytics
+```
+
+## Post 25 · 20/12 · Idempotência em APIs
+```
+Em APIs, idempotência salva você de duplicar pedidos.
+
+Se o cliente repete a mesma requisição, por timeout ou clique duplo, o servidor precisa devolver o mesmo resultado sem refazer o efeito. Cobrar duas vezes ou mandar a mesma mensagem duas vezes é o erro clássico.
+
+A solução comum: uma chave de idempotência enviada pelo cliente e guardada pelo servidor junto do resultado. Mesma chave, mesma resposta.
+
+Você já teve duplicidade causada por retry?
+
+#api #engenharia #backend
+```
+
+## Post 26 · 21/12 · Projeto reproduzível vale mais que certificado
+```
+Na minha opinião, um projeto reproduzível diz mais sobre quem trabalha com dados do que uma lista de certificados.
+
+Reproduzível quer dizer: pergunta clara, fonte citada, código que qualquer pessoa roda, números que batem e limites do dado escritos. Isso mostra raciocínio, não só ferramenta.
+
+Certificado prova que você estudou. Um projeto honesto prova que você sabe responder uma pergunta com dados.
+
+O que você colocaria num portfólio hoje?
+
+#carreira #dados #analytics
+```
+
+## Post 27 · 22/12 · Cache: fácil de começar, difícil de acertar
+```
+Cache é a otimização mais fácil de começar e a mais difícil de acertar.
+
+O ganho é óbvio: responder mais rápido e gastar menos. O custo é a invalidação: quando o dado muda, quem avisa o cache?
+
+Defina antes o prazo aceitável de dado velho, a chave que identifica cada item e o que acontece quando o cache falha. Sem isso, você troca um problema de performance por um de consistência.
+
+Onde o cache já te pregou uma peça?
+
+#backend #performance #engenharia
 ```
