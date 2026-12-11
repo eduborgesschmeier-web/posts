@@ -27,7 +27,7 @@ A rotina "Post diário no LinkedIn do Eduardo (calendário)" publica no máximo 
 | 11 | 11/12 | WhatsApp MCP com freios | texto | **publicado** em 01/12 (urn:li:share:7533608405765324800) |
 | 12 | 12/12 | Token Optimizer: 96,5% de contexto repetido | texto | depende: confirmar números e OK do Thiago (dados da factory dele) |
 | 13 | 13/12 | Balanço de 13 dias + pergunta à comunidade | texto | depende: o texto diz 13 posts em 13 dias e isso não é verdade; reescrever antes |
-| 14 | 09/12 | SQL: a linha duplicada depois do JOIN | texto | pronto |
+| 14 | 09/12 | SQL: a linha duplicada depois do JOIN | texto | publicado 11/12 (urn:li:share:7537136402988277760) |
 | 15 | 10/12 | A média esconde quase tudo | texto | pronto |
 | 16 | 11/12 | IA como estagiário rápido | texto | pronto |
 | 17 | 12/12 | Mensagem de commit é documentação | texto | pronto |
