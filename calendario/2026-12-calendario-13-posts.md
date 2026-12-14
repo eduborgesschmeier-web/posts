@@ -30,7 +30,7 @@ A rotina "Post diário no LinkedIn do Eduardo (calendário)" publica no máximo 
 | 14 | 09/12 | SQL: a linha duplicada depois do JOIN | texto | publicado 11/12 (urn:li:share:7537136402988277760) |
 | 15 | 10/12 | A média esconde quase tudo | texto | pronto |
 | 16 | 11/12 | IA como estagiário rápido | texto | pronto |
-| 17 | 12/12 | Mensagem de commit é documentação | texto | pronto |
+| 17 | 12/12 | Mensagem de commit é documentação | texto | publicado 14/12 (urn:li:share:7538364850255650816) |
 | 18 | 13/12 | Segredo no repositório é segredo publicado | texto | pronto |
 | 19 | 14/12 | Quando sair da planilha e ir para código | texto | pronto |
 | 20 | 15/12 | Log útil conta o porquê | texto | pronto |
