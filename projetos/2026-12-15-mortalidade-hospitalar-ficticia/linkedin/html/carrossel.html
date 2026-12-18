@@ -1,0 +1,53 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face { font-family: Sora; src: url(file:///home/claude/posts/projetos/2026-12-15-mortalidade-hospitalar-ficticia/fontes/sora.woff2) format("woff2"); font-weight: 100 800; }
+@font-face { font-family: Manrope; src: url(file:///home/claude/posts/projetos/2026-12-15-mortalidade-hospitalar-ficticia/fontes/manrope.woff2) format("woff2"); font-weight: 200 800; }
+@font-face { font-family: "JetBrains Mono"; src: url(file:///home/claude/posts/projetos/2026-12-15-mortalidade-hospitalar-ficticia/fontes/jetbrains-mono.woff2) format("woff2"); font-weight: 400; }
+:root { --bg:#000; --panel:#0B0D10; --line:rgba(244,247,248,.13); --fg:#F4F7F8; --fg2:rgba(244,247,248,.84);
+  --muted:rgba(244,247,248,.68); --brand:#35C6F4; --wash:rgba(53,198,244,.12); }
+* { box-sizing:border-box; margin:0; padding:0; }
+@page { size:1080px 1350px; margin:0; }
+body { background:#000; }
+.slide { width:1080px; height:1350px; background:var(--bg); color:var(--fg); font-family:Manrope,sans-serif;
+  position:relative; overflow:hidden; page-break-after:always; padding:96px 88px 0; display:flex; flex-direction:column; }
+.slide::before { content:""; position:absolute; inset:0; background:radial-gradient(900px 560px at 85% -8%, rgba(53,198,244,.16), transparent 70%); pointer-events:none; }
+.rot { font-family:"JetBrains Mono",monospace; font-size:24px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); }
+.rot b { color:var(--brand); font-weight:400; }
+h1,h2,h3 { font-family:Sora,sans-serif; letter-spacing:-.025em; line-height:1.08; font-weight:600; }
+h1 { font-size:92px; margin-top:36px; } .p1 h1 { font-size:78px; margin-top:24px; } .p1 .corpo { justify-content:flex-start; padding-top:8px; } .p1 .grade { gap:18px; margin-top:34px; } .p1 .card { padding:26px 30px 28px; } .p1 .card h3 { font-size:33px; } .p1 .card p { font-size:25px; margin-top:8px; } .p1 .card .n { margin-bottom:8px; } h2 { font-size:68px; margin-top:30px; }
+h1 em,h2 em { font-style:normal; color:var(--brand); }
+p.lide { font-size:36px; line-height:1.42; color:var(--fg2); margin-top:34px; }
+.corpo { flex:1; display:flex; flex-direction:column; justify-content:center; position:relative; }
+.rodape { height:132px; display:flex; align-items:center; justify-content:space-between; border-top:1px solid var(--line);
+  font-family:"JetBrains Mono",monospace; font-size:20px; color:var(--muted); position:relative; margin:0 -0px; }
+.logo { height:34px; width:auto; color:var(--fg); }
+.grade { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin-top:44px; }
+.card { background:var(--panel); border:1px solid var(--line); border-radius:22px; padding:34px 34px 36px; }
+.card h3 { font-size:36px; } .card p { font-size:27px; line-height:1.4; color:var(--muted); margin-top:12px; }
+.card .n { font-family:"JetBrains Mono",monospace; font-size:22px; color:var(--brand); margin-bottom:14px; display:block; }
+.num { background:var(--panel); border:1px solid var(--line); border-radius:22px; padding:40px 38px; }
+.num strong { display:block; font-family:Sora,sans-serif; font-size:104px; line-height:1; letter-spacing:-.03em; font-variant-numeric:tabular-nums; }
+.num strong small { font-size:46px; letter-spacing:-.01em; color:var(--fg2); margin-left:6px; }
+.num span { display:block; font-size:28px; color:var(--muted); margin-top:18px; line-height:1.35; }
+.passo { display:flex; gap:30px; align-items:flex-start; padding:34px 0; border-top:1px solid var(--line); }
+.passo:last-child { border-bottom:1px solid var(--line); }
+.passo .i { font-family:Sora,sans-serif; font-size:58px; color:var(--brand); width:78px; line-height:1; }
+.passo h3 { font-size:40px; } .passo p { font-size:28px; line-height:1.4; color:var(--muted); margin-top:10px; }
+table { width:100%; border-collapse:collapse; margin-top:40px; }
+td,th { text-align:left; padding:24px 0; border-top:1px solid var(--line); font-size:29px; vertical-align:top; }
+th { font-family:"JetBrains Mono",monospace; font-size:21px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); font-weight:400; border-top:none; padding-bottom:14px; }
+td.s { color:var(--brand); font-weight:700; } td.n { color:#F4B24A; font-weight:700; } td:first-child,th:first-child { width:46%; padding-right:24px; }
+.aviso { margin-top:40px; border-left:4px solid var(--brand); padding:6px 0 6px 26px; font-size:30px; line-height:1.4; color:var(--fg2); }
+svg text { font-family:Manrope,sans-serif; }
+.rodape span{white-space:nowrap} .rodape span:nth-child(2){color:#F4B24A}</style><body><section class="slide"><div class="rot">Projeto de dados · <b>dados fictícios</b></div><div class="corpo"><h1>O hospital com mais óbitos é o <em>pior</em> hospital?</h1><p class="lide">Simulei 5.000.000 internações em 320 hospitais e plantei a resposta certa. Dos 10 piores pela taxa bruta, só 1 estava entre os 10 piores de verdade.</p></div><div class="rodape"><span>Bruta x O/E</span><span>Dados fictícios · semente 20261215 · 15/12/2026</span><span>1/6</span></div></section><section class="slide"><div class="rot">O paradoxo</div><div class="corpo"><h2>Quem recebe os casos graves parece pior.</h2>
+  <table><tr><th>Medida</th><th>Referência (76)</th><th>Gerais (244)</th></tr>
+  <tr><td>Taxa bruta de óbito</td><td class="n">7,06%</td><td>2,58%</td></tr>
+  <tr><td>Pacientes com 80 anos ou mais</td><td>14,0%</td><td>5,0%</td></tr>
+  <tr><td>Internações de urgência</td><td>70,0%</td><td>55,0%</td></tr>
+  <tr><td>Óbitos observados ÷ esperados (O/E)</td><td class="s">0,99</td><td>1,02</td></tr></table>
+  <div class="aviso" style="font-size:27px">Taxa bruta 2,7 vezes maior, e O/E abaixo de 1: morre menos do que o perfil dos pacientes prevê.</div></div><div class="rodape"><span>Bruta x O/E</span><span>Dados fictícios · semente 20261215 · 15/12/2026</span><span>2/6</span></div></section><section class="slide"><div class="rot">Quem acha os 10 piores</div><div class="corpo"><h2>Acertos entre os 10 piores <em>de verdade</em>.</h2><div style="margin-top:48px"><svg viewBox="0 0 904 360" width="904" height="360"><text x="0" y="46" font-size="30" font-weight="700" fill="#F4F7F8">Taxa bruta</text><rect x="0" y="64" width="760" height="64" rx="4" fill="rgba(244,247,248,.08)"/><rect x="0" y="64" width="76.0" height="64" rx="4" fill="#5A646B"/><text x="92.0" y="110" font-size="38" font-weight="700" fill="#F4F7F8">1 de 10</text><text x="0" y="206" font-size="30" font-weight="700" fill="#F4F7F8">Razão O/E (ajustada)</text><rect x="0" y="224" width="760" height="64" rx="4" fill="rgba(244,247,248,.08)"/><rect x="0" y="224" width="608.0" height="64" rx="4" fill="#35C6F4"/><text x="624.0" y="270" font-size="38" font-weight="700" fill="#F4F7F8">8 de 10</text><line x1="0" y1="10" x2="0" y2="340" stroke="rgba(244,247,248,.3)"/></svg></div><p class="lide" style="font-size:30px;margin-top:20px">Os 10 piores pela taxa bruta: 10 são hospitais de referência. Pela O/E: 1.</p></div><div class="rodape"><span>Bruta x O/E</span><span>Dados fictícios · semente 20261215 · 15/12/2026</span><span>3/6</span></div></section><section class="slide"><div class="rot">Conferindo com a verdade plantada</div><div class="corpo"><h2>A ajustada segue a verdade. A bruta, nem tanto.</h2><div class="grade">
+  <div class="num"><strong>0,34</strong><span>correlação de postos entre taxa bruta e efeito verdadeiro</span></div>
+  <div class="num"><strong style="color:#35C6F4">0,95</strong><span>correlação de postos entre O/E e efeito verdadeiro</span></div></div>
+  <div class="aviso" style="font-size:28px">102 hospitais ficaram com O/E acima de 1 com 95% de confiança. Todos os 102 tinham, de fato, efeito verdadeiro pior que o neutro.</div></div><div class="rodape"><span>Bruta x O/E</span><span>Dados fictícios · semente 20261215 · 15/12/2026</span><span>4/6</span></div></section><section class="slide"><div class="rot">Como foi feito</div><div class="corpo"><h2>Padronização indireta, em 3 passos.</h2><div style="margin-top:44px">
+  <div class="passo"><div class="i">1</div><div><h3>Taxa de cada perfil</h3><p>140 estratos: faixa etária x grupo de diagnóstico x urgência.</p></div></div>
+  <div class="passo"><div class="i">2</div><div><h3>Óbitos esperados por hospital</h3><p>Soma da taxa do estrato de cada internação: o que se esperaria com aqueles pacientes.</p></div></div>
+  <div class="passo"><div class="i">3</div><div><h3>O/E com intervalo de 95%</h3><p>Observado ÷ esperado. Hospital pequeno ganha intervalo largo, e não vira manchete por acaso.</p></div></div></div></div><div class="rodape"><span>Bruta x O/E</span><span>Dados fictícios · semente 20261215 · 15/12/2026</span><span>5/6</span></div></section><section class="slide"><div class="rot">O limite</div><div class="corpo"><h2>O ajuste só corrige o que foi <em>medido</em>.</h2><p class="lide">Aqui a O/E acertou porque a simulação só usa idade, diagnóstico e urgência, e o ajuste mediu os três. No dado real há gravidade que não vai para o registro, código de diagnóstico mal preenchido e paciente transferido.</p><div class="aviso">Antes de ranquear, pergunte: comparando o quê com o quê?</div></div><div class="rodape"><span>Bruta x O/E</span><span>Dados fictícios · semente 20261215 · 15/12/2026</span><span>6/6</span></div></section></body>

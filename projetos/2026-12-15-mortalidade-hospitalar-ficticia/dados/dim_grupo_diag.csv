@@ -1,0 +1,11 @@
+codigo,grupo_diag
+0,parto
+1,cirurgia eletiva
+2,trauma
+3,respiratorio
+4,cardiaco
+5,neoplasia
+6,AVC
+7,sepse
+8,renal
+9,outros clinicos
