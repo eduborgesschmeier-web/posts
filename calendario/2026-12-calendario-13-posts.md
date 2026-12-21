@@ -36,7 +36,7 @@ A rotina "Post diário no LinkedIn do Eduardo (calendário)" publica no máximo 
 | 20 | 15/12 | Log útil conta o porquê | texto | pronto |
 | 21 | 16/12 | Backup que nunca foi restaurado | texto | pronto |
 | 22 | 17/12 | Prompt bom é especificação boa | texto | publicado 19/12 (urn:li:share:7540096676443783168) |
-| 23 | 18/12 | Nome de teste descreve a falha | texto | pronto |
+| 23 | 18/12 | Nome de teste descreve a falha | texto | publicado 20/12 (urn:li:share:7540607859689066496) |
 | 24 | 19/12 | DAX: contexto de filtro | texto | pronto |
 | 25 | 20/12 | Idempotência em APIs | texto | pronto |
 | 26 | 21/12 | Projeto reproduzível vale mais que certificado | texto | pronto |
