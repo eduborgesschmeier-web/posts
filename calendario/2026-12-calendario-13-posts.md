@@ -33,7 +33,7 @@ A rotina "Post diário no LinkedIn do Eduardo (calendário)" publica no máximo 
 | 17 | 12/12 | Mensagem de commit é documentação | texto | publicado 14/12 (urn:li:share:7538364850255650816) |
 | 18 | 13/12 | Segredo no repositório é segredo publicado | texto | publicado 15/12 (urn:li:share:7538582699897151489) |
 | 19 | 14/12 | Quando sair da planilha e ir para código | texto | publicado 16/12 (urn:li:share:7539045367703769088; ATENÇÃO: saiu "versionÃ¡vel" no lugar de "versionável", corrigir à mão) |
-| 20 | 15/12 | Log útil conta o porquê | texto | pronto |
+| 20 | 15/12 | Log útil conta o porquê | texto | publicado 27/12 (urn:li:share:7542995221765345281) |
 | 21 | 16/12 | Backup que nunca foi restaurado | texto | pronto |
 | 22 | 17/12 | Prompt bom é especificação boa | texto | publicado 19/12 (urn:li:share:7540096676443783168) |
 | 23 | 18/12 | Nome de teste descreve a falha | texto | publicado 20/12 (urn:li:share:7540607859689066496) |
