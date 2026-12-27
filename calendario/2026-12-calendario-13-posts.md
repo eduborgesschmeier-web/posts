@@ -29,7 +29,7 @@ A rotina "Post diário no LinkedIn do Eduardo (calendário)" publica no máximo 
 | 13 | 13/12 | Balanço de 13 dias + pergunta à comunidade | texto | depende: o texto diz 13 posts em 13 dias e isso não é verdade; reescrever antes |
 | 14 | 09/12 | SQL: a linha duplicada depois do JOIN | texto | publicado 11/12 (urn:li:share:7537136402988277760) |
 | 15 | 10/12 | A média esconde quase tudo | texto | publicado 25/12 (urn:li:share:7542227007154327553) |
-| 16 | 11/12 | IA como estagiário rápido | texto | pronto |
+| 16 | 11/12 | IA como estagiário rápido | texto | publicado 26/12 (urn:li:share:7542779008032251904) |
 | 17 | 12/12 | Mensagem de commit é documentação | texto | publicado 14/12 (urn:li:share:7538364850255650816) |
 | 18 | 13/12 | Segredo no repositório é segredo publicado | texto | publicado 15/12 (urn:li:share:7538582699897151489) |
 | 19 | 14/12 | Quando sair da planilha e ir para código | texto | publicado 16/12 (urn:li:share:7539045367703769088; ATENÇÃO: saiu "versionÃ¡vel" no lugar de "versionável", corrigir à mão) |
