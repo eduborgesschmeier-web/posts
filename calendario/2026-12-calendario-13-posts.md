@@ -40,7 +40,7 @@ A rotina "Post diário no LinkedIn do Eduardo (calendário)" publica no máximo 
 | 24 | 19/12 | DAX: contexto de filtro | texto | publicado 21/12 (urn:li:share:7540773065526378497) |
 | 25 | 20/12 | Idempotência em APIs | texto | publicado 29/12 (urn:li:share:7543774758237253632) |
 | 26 | 21/12 | Projeto reproduzível vale mais que certificado | texto | publicado 30/12 (urn:li:share:7544039584452702208) |
-| 27 | 22/12 | Cache: fácil de começar, difícil de acertar | texto | pronto |
+| 27 | 22/12 | Cache: fácil de começar, difícil de acertar | texto | publicado 31/12 (urn:li:share:7545164276009869312) |
 
 ---
 
