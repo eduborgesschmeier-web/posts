@@ -26,7 +26,7 @@ A rotina "Post diário no LinkedIn do Eduardo (calendário)" publica no máximo 
 | 10 | 10/12 | Power BI: 25 medidas DAX conferidas | texto | depende: montar e testar no Power BI Desktop antes |
 | 11 | 11/12 | WhatsApp MCP com freios | texto | **publicado** em 01/12 (urn:li:share:7533608405765324800) |
 | 12 | 12/12 | Token Optimizer: 96,5% de contexto repetido | texto | depende: confirmar números e OK do Thiago (dados da factory dele) |
-| 13 | 13/12 | Balanço de dezembro + pergunta à comunidade | texto | depende: texto reescrito em 02/01; falta o OK do Edu |
+| 13 | 03/01 | Balanço de dezembro + pergunta à comunidade | texto | pronto (OK do Edu em 02/01; agendado para 03/01) |
 | 14 | 09/12 | SQL: a linha duplicada depois do JOIN | texto | publicado 11/12 (urn:li:share:7537136402988277760) |
 | 15 | 25/12 | A média esconde quase tudo | texto | publicado 25/12 (urn:li:share:7542227007154327553) |
 | 16 | 26/12 | IA como estagiário rápido | texto | publicado 26/12 (urn:li:share:7542779008032251904) |
@@ -210,7 +210,7 @@ Medir primeiro, otimizar depois.
 ```
 Fonte: o relatório de contexto da sessão (Genesis Token Optimizer, `apps/genesis-tokens`). Depende: conferir os números no repo e pedir OK do Thiago (dados da factory dele).
 
-## Post 13 · 13/12 · Balanço
+## Post 13 · 03/01 · Balanço
 ```
 Passei dezembro escrevendo aqui sobre dados e tecnologia. Quatro ideias voltaram várias vezes.
 
