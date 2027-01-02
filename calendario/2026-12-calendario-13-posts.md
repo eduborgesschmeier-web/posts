@@ -41,6 +41,10 @@ A rotina "Post diário no LinkedIn do Eduardo (calendário)" publica no máximo 
 | 25 | 29/12 | Idempotência em APIs | texto | publicado 29/12 (urn:li:share:7543774758237253632) |
 | 26 | 30/12 | Projeto reproduzível vale mais que certificado | texto | publicado 30/12 (urn:li:share:7544039584452702208) |
 | 27 | 02/01 | Cache: fácil de começar, difícil de acertar | texto | publicado 02/01 (urn:li:share:7545164276009869312) |
+| 28 | 05/01 | 81% de chance não é certeza | texto | depende: escrito em 02/01; falta o OK do Edu |
+| 29 | 07/01 | O dado que falta mudou o ranking (dados fictícios) | texto | depende: escrito em 02/01; falta o OK do Edu |
+| 30 | 12/01 | O modelo maior e mais barato | texto | depende: escrito em 02/01; falta o OK do Edu |
+| 31 | 14/01 | Conta certa, painel quebrado (dados fictícios) | texto | depende: escrito em 02/01; falta o OK do Edu |
 
 ---
 
@@ -407,3 +411,92 @@ Onde o cache já te pregou uma peça?
 
 #backend #performance #engenharia
 ```
+
+## Posts com histórias e números dos projetos do Edu (escritos em 02/01; nenhum sai sem o OK dele)
+
+## Post 28 · 05/01 · 81% de chance não é certeza
+```
+O Palmeiras tinha 81% de chance de ser campeão brasileiro. Perdeu o título para o Flamengo.
+
+O modelo errou? Com um caso só, não dá para saber.
+
+Montei um painel no Power BI com as chances de título rodada a rodada. Na 21ª, estava assim: Palmeiras 81,2%, Flamengo 14,5%. Cinco rodadas depois, o Flamengo já era o favorito, com 58,8%.
+
+O que muita gente lê em "81%" é "já ganhou". O que o número diz é outra coisa: em cada 5 situações parecidas, mais ou menos 1 termina diferente. Essa foi a 1.
+
+Para saber se um modelo é bom, eu juntaria todas as vezes em que ele disse 80% e contaria quantas aconteceram. Se foram perto de 80%, ele está calibrado, mesmo errando algumas.
+
+Previsão de vendas, risco de atraso, chance de cancelamento: a mesma conta vale para todas.
+
+Na sua empresa, alguém confere depois se as previsões acertaram?
+
+Fonte das chances: Modelo ValorFinal, CC BY 4.0.
+
+#powerbi #dados #estatística
+```
+Fonte: `projetos/2026-11-18-brasileirao-2026/dados/brutos/historico.csv`. Rodada 21 (origem "publicado"): Palmeiras 81,20, Flamengo 14,47. Rodada 26: Flamengo 58,77, Palmeiras 38,12. Título do Flamengo em 21/11/2026: Band e Wikipédia ("2026 Campeonato Brasileiro Série A"), consultadas por busca em 02/01/2027.
+
+## Post 29 · 07/01 · O dado que falta mudou o ranking (dados fictícios)
+```
+Meu painel dizia 16,1% de atraso. A taxa real era 27,1%.
+
+Nenhuma fórmula estava errada. O problema era o dado que não existia.
+
+Fiz um projeto com 6,2 milhões de voos fictícios, simulados por mim. Uma das cinco companhias deixou de registrar o horário em 23,8% dos voos durante seis meses. E os voos atrasados eram os que mais sumiam.
+
+Resultado: a companhia com o pior registro apareceu como a mais pontual das cinco.
+
+Como os dados são simulados, eu conheço a resposta certa. Numa empresa de verdade, ninguém me avisaria.
+
+Por isso o painel mostra a faixa possível, e não só um número: entre 12,2% e 36,0%. Fica menos bonito e bem mais honesto.
+
+Quando alguém aparece muito melhor que os outros, a primeira pergunta deveria ser: quanto dado está faltando ali?
+
+Você já viu alguém ser elogiado por causa de dado faltando?
+
+#powerbi #dados #qualidadededados
+```
+Fonte: `projetos/2026-11-06-atrasos-voos-ficticios/guia/numeros-post.json` (0,1606; 0,2711; 0,2376; 0,1224; 0,3600; 6.207.271 voos; abr a set/2024). Mesmo caso do post 9 (carrossel): usar um ou outro.
+
+## Post 30 · 12/01 · O modelo maior e mais barato
+```
+Coletei o preço de 314 modelos de ar-condicionado. Em alguns casos, o aparelho maior custava menos que o menor.
+
+Comparei só modelos do mesmo tipo: split inverter, só frio.
+
+O preço do meio entre os 48 modelos de 9.000 BTUs era R$ 1.994. Dos 42 modelos de 12.000 BTUs, 10 custavam menos do que isso.
+
+E dentro do mesmo tamanho a distância era grande: os de 12.000 iam de R$ 1.779 a R$ 3.673. Mais que o dobro.
+
+A diferença pode ter motivo: marca, consumo, garantia, recursos. O preço sozinho não conta. Mas quem só olha um modelo nem descobre que existe a pergunta.
+
+A coleta foi um script em Python lendo um site comparador de preços. É uma foto de um dia, 20 de novembro de 2026, com a menor oferta de cada modelo. Não vale como preço de hoje.
+
+Que compra você faria diferente se visse todos os preços numa tabela?
+
+#python #dados #analytics
+```
+Fonte: `produtos/orcamento-ar/dados/aparelhos-2026-11-20.csv` (314 linhas; filtro inverter = 1 e ciclo = frio; 9.000: n 48, mediana 1.993,95; 12.000: n 42, mín. 1.778,56, máx. 3.672,63; 10 abaixo da mediana do 9.000).
+
+## Post 31 · 14/01 · Conta certa, painel quebrado (dados fictícios)
+```
+37 de 37 cálculos conferidos. E o painel abriu quebrado.
+
+Gerei um relatório de Power BI por código, com dados fictícios de voos. Antes de abrir, conferi as medidas por dois caminhos diferentes. Tudo batia.
+
+Aí abri no Power BI Desktop e anotei 9 problemas. Alguns deles:
+
+1. Os títulos estavam cortados.
+2. Duas tabelas apareciam sem as colunas de números.
+3. O funil estava em ordem alfabética.
+4. Um cartão mostrava "6 Mi" no lugar de 6.084.871 voos.
+
+Nenhuma conferência de cálculo pegaria isso. A conta estava certa, e mesmo assim o painel não servia para quem fosse abrir.
+
+São duas perguntas separadas: o número está certo? E a pessoa consegue ler o número? A segunda só se responde olhando a tela.
+
+Qual foi o erro mais bobo que você só viu depois de publicar um painel?
+
+#powerbi #dax #dados
+```
+Fonte: `projetos/2026-11-06-atrasos-voos-ficticios/pbip/README-PBIP.md` (tabela "O que deu errado no teste", 9 itens; 37 de 37 conferências; 6.084.871 realizados). Parte do post 10: se este sair, o 10 perde o sentido.
