@@ -41,10 +41,10 @@ A rotina "Post diário no LinkedIn do Eduardo (calendário)" publica no máximo 
 | 25 | 29/12 | Idempotência em APIs | texto | publicado 29/12 (urn:li:share:7543774758237253632) |
 | 26 | 30/12 | Projeto reproduzível vale mais que certificado | texto | publicado 30/12 (urn:li:share:7544039584452702208) |
 | 27 | 02/01 | Cache: fácil de começar, difícil de acertar | texto | publicado 02/01 (urn:li:share:7545164276009869312) |
-| 28 | 05/01 | 81% de chance não é certeza | texto | depende: escrito em 02/01; falta o OK do Edu |
-| 29 | 07/01 | O dado que falta mudou o ranking (dados fictícios) | texto | depende: escrito em 02/01; falta o OK do Edu |
-| 30 | 12/01 | O modelo maior e mais barato | texto | depende: escrito em 02/01; falta o OK do Edu |
-| 31 | 14/01 | Conta certa, painel quebrado (dados fictícios) | texto | depende: escrito em 02/01; falta o OK do Edu |
+| 28 | 05/01 | 81% de chance não é certeza | texto | pronto (OK do Edu em 02/01; agendado para 05/01) |
+| 29 | 07/01 | O dado que falta mudou o ranking (dados fictícios) | texto | pronto (OK do Edu em 02/01; agendado para 07/01) |
+| 30 | 12/01 | O modelo maior e mais barato | texto | pronto (OK do Edu em 02/01; agendado para 12/01) |
+| 31 | 14/01 | Conta certa, painel quebrado (dados fictícios) | texto | pronto (OK do Edu em 02/01; agendado para 14/01) |
 
 ---
 
