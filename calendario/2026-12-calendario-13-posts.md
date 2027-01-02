@@ -26,21 +26,21 @@ A rotina "Post diário no LinkedIn do Eduardo (calendário)" publica no máximo 
 | 10 | 10/12 | Power BI: 25 medidas DAX conferidas | texto | depende: montar e testar no Power BI Desktop antes |
 | 11 | 11/12 | WhatsApp MCP com freios | texto | **publicado** em 01/12 (urn:li:share:7533608405765324800) |
 | 12 | 12/12 | Token Optimizer: 96,5% de contexto repetido | texto | depende: confirmar números e OK do Thiago (dados da factory dele) |
-| 13 | 13/12 | Balanço de 13 dias + pergunta à comunidade | texto | depende: o texto diz 13 posts em 13 dias e isso não é verdade; reescrever antes |
+| 13 | 13/12 | Balanço de dezembro + pergunta à comunidade | texto | depende: texto reescrito em 02/01; falta o OK do Edu |
 | 14 | 09/12 | SQL: a linha duplicada depois do JOIN | texto | publicado 11/12 (urn:li:share:7537136402988277760) |
-| 15 | 10/12 | A média esconde quase tudo | texto | publicado 25/12 (urn:li:share:7542227007154327553) |
-| 16 | 11/12 | IA como estagiário rápido | texto | publicado 26/12 (urn:li:share:7542779008032251904) |
-| 17 | 12/12 | Mensagem de commit é documentação | texto | publicado 14/12 (urn:li:share:7538364850255650816) |
-| 18 | 13/12 | Segredo no repositório é segredo publicado | texto | publicado 15/12 (urn:li:share:7538582699897151489) |
-| 19 | 14/12 | Quando sair da planilha e ir para código | texto | publicado 16/12 (urn:li:share:7539045367703769088; ATENÇÃO: saiu "versionÃ¡vel" no lugar de "versionável", corrigir à mão) |
-| 20 | 15/12 | Log útil conta o porquê | texto | publicado 27/12 (urn:li:share:7542995221765345281) |
-| 21 | 16/12 | Backup que nunca foi restaurado | texto | publicado 28/12 (urn:li:share:7543290100722507777) |
-| 22 | 17/12 | Prompt bom é especificação boa | texto | publicado 19/12 (urn:li:share:7540096676443783168) |
-| 23 | 18/12 | Nome de teste descreve a falha | texto | publicado 20/12 (urn:li:share:7540607859689066496) |
-| 24 | 19/12 | DAX: contexto de filtro | texto | publicado 21/12 (urn:li:share:7540773065526378497) |
-| 25 | 20/12 | Idempotência em APIs | texto | publicado 29/12 (urn:li:share:7543774758237253632) |
-| 26 | 21/12 | Projeto reproduzível vale mais que certificado | texto | publicado 30/12 (urn:li:share:7544039584452702208) |
-| 27 | 22/12 | Cache: fácil de começar, difícil de acertar | texto | publicado 31/12 (urn:li:share:7545164276009869312) |
+| 15 | 25/12 | A média esconde quase tudo | texto | publicado 25/12 (urn:li:share:7542227007154327553) |
+| 16 | 26/12 | IA como estagiário rápido | texto | publicado 26/12 (urn:li:share:7542779008032251904) |
+| 17 | 14/12 | Mensagem de commit é documentação | texto | publicado 14/12 (urn:li:share:7538364850255650816) |
+| 18 | 15/12 | Segredo no repositório é segredo publicado | texto | publicado 15/12 (urn:li:share:7538582699897151489) |
+| 19 | 16/12 | Quando sair da planilha e ir para código | texto | publicado 16/12 (urn:li:share:7539045367703769088; ATENÇÃO: saiu "versionÃ¡vel" no lugar de "versionável", corrigir à mão) |
+| 20 | 27/12 | Log útil conta o porquê | texto | publicado 27/12 (urn:li:share:7542995221765345281) |
+| 21 | 28/12 | Backup que nunca foi restaurado | texto | publicado 28/12 (urn:li:share:7543290100722507777) |
+| 22 | 19/12 | Prompt bom é especificação boa | texto | publicado 19/12 (urn:li:share:7540096676443783168) |
+| 23 | 20/12 | Nome de teste descreve a falha | texto | publicado 20/12 (urn:li:share:7540607859689066496) |
+| 24 | 21/12 | DAX: contexto de filtro | texto | publicado 21/12 (urn:li:share:7540773065526378497) |
+| 25 | 29/12 | Idempotência em APIs | texto | publicado 29/12 (urn:li:share:7543774758237253632) |
+| 26 | 30/12 | Projeto reproduzível vale mais que certificado | texto | publicado 30/12 (urn:li:share:7544039584452702208) |
+| 27 | 02/01 | Cache: fácil de começar, difícil de acertar | texto | publicado 02/01 (urn:li:share:7545164276009869312) |
 
 ---
 
@@ -212,16 +212,16 @@ Fonte: o relatório de contexto da sessão (Genesis Token Optimizer, `apps/genes
 
 ## Post 13 · 13/12 · Balanço
 ```
-13 posts em 13 dias. O que aprendi.
+Passei dezembro escrevendo aqui sobre dados e tecnologia. Quatro ideias voltaram várias vezes.
 
-1. Resultado que aparece uma vez não é resultado: precisa se repetir em corte independente.
-2. Intervalo é mais honesto do que número único.
-3. O registro do que falhou vale tanto quanto o do que funcionou.
-4. Dado público é cheio de buracos: avise onde ele termina.
+1. Resultado que aparece uma vez ainda não é resultado. Ele precisa se repetir em dados novos.
+2. Um intervalo é mais honesto do que um número sozinho.
+3. O que falhou merece registro tanto quanto o que funcionou.
+4. Verificar vale para tudo: o JOIN, o backup e a resposta da IA.
 
-Qual base pública você cruzaria primeiro, e que pergunta faria a ela?
+Se você pudesse cruzar duas bases públicas, quais seriam e que pergunta faria a elas?
 
-#dadosabertos #cienciadedados #estatística
+#dados #estatística #tecnologia
 ```
 
 ## Posts gerais de tecnologia (decisão do Edu em 08/12: assuntos gerais, não só os projetos dele)
@@ -239,7 +239,7 @@ Qual foi o JOIN mais traiçoeiro que você já pegou?
 #sql #dados #analytics
 ```
 
-## Post 15 · 10/12 · A média esconde quase tudo
+## Post 15 · 25/12 · A média esconde quase tudo
 ```
 A média esconde quase tudo.
 
@@ -252,7 +252,7 @@ Você costuma olhar a mediana ou só a média?
 #estatística #dados #analytics
 ```
 
-## Post 16 · 11/12 · IA como estagiário rápido
+## Post 16 · 26/12 · IA como estagiário rápido
 ```
 Trate um modelo de linguagem como um estagiário muito rápido: ele produz bastante, não cansa e às vezes erra com confiança.
 
@@ -265,7 +265,7 @@ Como você verifica o que a IA te entrega?
 #ia #produtividade #tecnologia
 ```
 
-## Post 17 · 12/12 · Mensagem de commit é documentação
+## Post 17 · 14/12 · Mensagem de commit é documentação
 ```
 Mensagem de commit é documentação que viaja com o código.
 
@@ -278,7 +278,7 @@ Qual é a sua regra para mensagens de commit?
 #git #engenharia #desenvolvimento
 ```
 
-## Post 18 · 13/12 · Segredo no repositório é segredo publicado
+## Post 18 · 15/12 · Segredo no repositório é segredo publicado
 ```
 Segredo no repositório é segredo publicado.
 
@@ -291,7 +291,7 @@ Você já varreu os seus repositórios atrás de segredos?
 #segurança #devops #desenvolvimento
 ```
 
-## Post 19 · 14/12 · Quando sair da planilha e ir para código
+## Post 19 · 16/12 · Quando sair da planilha e ir para código
 ```
 Quando sair da planilha e ir para código?
 
@@ -304,7 +304,7 @@ O que você ainda faz à mão toda semana?
 #python #excel #automação
 ```
 
-## Post 20 · 15/12 · Log útil conta o porquê
+## Post 20 · 27/12 · Log útil conta o porquê
 ```
 Um log útil conta o que aconteceu e por quê, não só que deu erro.
 
@@ -317,7 +317,7 @@ O que o seu log diria se ele pudesse falar?
 #observabilidade #engenharia #devops
 ```
 
-## Post 21 · 16/12 · Backup que nunca foi restaurado
+## Post 21 · 28/12 · Backup que nunca foi restaurado
 ```
 Backup que nunca foi restaurado é esperança, não backup.
 
@@ -330,7 +330,7 @@ Quando foi o seu último teste de restauração?
 #backup #infraestrutura #segurança
 ```
 
-## Post 22 · 17/12 · Prompt bom é especificação boa
+## Post 22 · 19/12 · Prompt bom é especificação boa
 ```
 Um bom prompt é uma boa especificação.
 
@@ -343,7 +343,7 @@ Que instrução mais melhorou as suas respostas?
 #ia #prompts #produtividade
 ```
 
-## Post 23 · 18/12 · Nome de teste descreve a falha
+## Post 23 · 20/12 · Nome de teste descreve a falha
 ```
 O nome de um teste deve descrever a falha, não a função.
 
@@ -356,7 +356,7 @@ Como você nomeia os seus testes?
 #testes #qualidade #desenvolvimento
 ```
 
-## Post 24 · 19/12 · DAX: contexto de filtro
+## Post 24 · 21/12 · DAX: contexto de filtro
 ```
 O conceito mais importante de DAX é o contexto de filtro.
 
@@ -369,7 +369,7 @@ Qual função DAX mais te surpreendeu?
 #powerbi #dax #dataanalytics
 ```
 
-## Post 25 · 20/12 · Idempotência em APIs
+## Post 25 · 29/12 · Idempotência em APIs
 ```
 Em APIs, idempotência salva você de duplicar pedidos.
 
@@ -382,7 +382,7 @@ Você já teve duplicidade causada por retry?
 #api #engenharia #backend
 ```
 
-## Post 26 · 21/12 · Projeto reproduzível vale mais que certificado
+## Post 26 · 30/12 · Projeto reproduzível vale mais que certificado
 ```
 Na minha opinião, um projeto reproduzível diz mais sobre quem trabalha com dados do que uma lista de certificados.
 
@@ -395,7 +395,7 @@ O que você colocaria num portfólio hoje?
 #carreira #dados #analytics
 ```
 
-## Post 27 · 22/12 · Cache: fácil de começar, difícil de acertar
+## Post 27 · 02/01 · Cache: fácil de começar, difícil de acertar
 ```
 Cache é a otimização mais fácil de começar e a mais difícil de acertar.
 
